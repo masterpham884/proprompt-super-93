@@ -1,0 +1,8 @@
+{
+  "name": "ProPrompt Assistant Ultimate",
+  "description": "The most powerful AI-powered tool for professional video creators. Generate cinematic prompts, scripts, and SEO metadata with Gemini 3.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
